@@ -1,0 +1,1 @@
+{"run_id": "dinov2_small__linear_probe__cosine__none__25d__all__s44", "params_total": 21555457, "params_treinaveis": 385, "segundos": 138.1, "gpu": "Tesla T4", "epochs": 6, "batch_size": 32, "base_lr": 2e-05}

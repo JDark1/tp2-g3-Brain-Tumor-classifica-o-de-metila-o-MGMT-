@@ -1,0 +1,1 @@
+{"run_id": "vit_small__linear_probe__cosine__none__25d__s42", "params_total": 21666049, "params_treinaveis": 385, "segundos": 500.9, "gpu": "Tesla T4", "epochs": 12, "batch_size": 32, "base_lr": 5e-05}

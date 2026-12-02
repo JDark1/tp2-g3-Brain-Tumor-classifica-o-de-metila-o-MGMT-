@@ -1,0 +1,4 @@
+model,aug,mean,std,count
+resnet50,geom,0.669,0.027,3
+resnet50,geom_photo,0.677,0.013,3
+resnet50,none,0.636,0.031,3

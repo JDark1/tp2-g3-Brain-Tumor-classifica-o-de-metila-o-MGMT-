@@ -1,0 +1,1 @@
+{"run_id": "resnet50__linear_probe__cosine__none__25d__all__s44", "params_total": 23510081, "params_treinaveis": 2049, "segundos": 167.6, "gpu": "Tesla T4", "epochs": 6, "batch_size": 32, "base_lr": 0.0001}

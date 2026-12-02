@@ -1,0 +1,1 @@
+{"run_id": "vit_small__finetune__cosine__geom__25d__all__s44", "params_total": 21609601, "params_treinaveis": 21609601, "segundos": 3124.8, "gpu": "Tesla T4", "epochs": 6, "batch_size": 32, "base_lr": 5e-05}

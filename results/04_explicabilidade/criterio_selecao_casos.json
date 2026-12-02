@@ -1,0 +1,23 @@
+{
+  "regra": "k=3: verdadeiros positivos, falsos positivos, falsos negativos e verdadeiros negativos de MAIOR confian\u00e7a do CNN_ft, mais os k=3 casos MAIS PR\u00d3XIMOS do limiar (0.5); mesmos pacientes para todos os modelos",
+  "confianca": "|prob - 0.5| do CNN_ft",
+  "corte": "central (len//2) da sequ\u00eancia T1wCE",
+  "semente": 42,
+  "pacientes": [
+    "00494",
+    "01003",
+    "00693",
+    "00495",
+    "00269",
+    "00727",
+    "00429",
+    "00285",
+    "00359",
+    "00834",
+    "00219",
+    "00298",
+    "00378",
+    "00840",
+    "00567"
+  ]
+}

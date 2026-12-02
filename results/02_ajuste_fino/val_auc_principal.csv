@@ -1,0 +1,12 @@
+model,regime,mean,std
+convnext_tiny,linear_probe,0.605,0.006
+dinov2_small,finetune,0.65,0.011
+dinov2_small,linear_probe,0.663,0.007
+radimagenet_resnet50,finetune,0.643,0.018
+radimagenet_resnet50,linear_probe,0.618,0.013
+resnet50,finetune,0.66,0.012
+resnet50,linear_probe,0.643,0.001
+tp1_glcm_logreg,classical,0.495,
+tp1_trivial,classical,0.5,
+vit_small,finetune,0.644,0.01
+vit_small,linear_probe,0.651,0.007

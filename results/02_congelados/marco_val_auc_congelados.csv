@@ -1,0 +1,6 @@
+model,mean,std
+dinov2_small,0.663,0.007
+vit_small,0.651,0.007
+resnet50,0.643,0.001
+radimagenet_resnet50,0.618,0.013
+convnext_tiny,0.605,0.006

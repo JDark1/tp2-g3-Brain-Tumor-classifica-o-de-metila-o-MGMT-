@@ -1,0 +1,17 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "epochs": 6,
+  "slices_per_patient": null,
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "skimage": "0.25.2",
+  "pydicom": "3.0.2",
+  "torch": "2.11.0+cpu",
+  "torchvision": "0.26.0+cpu",
+  "timm": "1.0.30",
+  "cuda": null,
+  "gpu": null
+}

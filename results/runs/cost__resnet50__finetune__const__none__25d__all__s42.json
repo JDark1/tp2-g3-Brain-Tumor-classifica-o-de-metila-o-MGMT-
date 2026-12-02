@@ -1,0 +1,1 @@
+{"run_id": "resnet50__finetune__const__none__25d__all__s42", "params_total": 23510081, "params_treinaveis": 23510081, "segundos": 4088.1, "gpu": "Tesla T4", "epochs": 6, "batch_size": 32, "base_lr": 0.0001}

@@ -1,0 +1,5 @@
+sequencia,pacientes,exames_validos,exames_excluidos_corrompidos,imagens_DICOM_originais,imagens_usadas_cache,ids_excluidos
+FLAIR,585,585,0,74248,121861,
+T1w,585,585,0,77627,106517,
+T1wCE,585,585,0,96766,113546,
+T2w,585,585,0,100000,123939,

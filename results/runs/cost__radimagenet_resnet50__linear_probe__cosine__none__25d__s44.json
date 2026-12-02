@@ -1,0 +1,1 @@
+{"run_id": "radimagenet_resnet50__linear_probe__cosine__none__25d__s44", "params_total": 23508032, "params_treinaveis": 2049, "segundos": 523.8, "gpu": "Tesla T4", "epochs": 12, "batch_size": 32, "base_lr": 0.0001}

@@ -1,0 +1,1 @@
+{"run_id": "convnext_tiny__linear_probe__cosine__none__25d__s43", "params_total": 27820897, "params_treinaveis": 769, "segundos": 615.0, "gpu": "Tesla T4", "epochs": 12, "batch_size": 32, "base_lr": 0.0001}

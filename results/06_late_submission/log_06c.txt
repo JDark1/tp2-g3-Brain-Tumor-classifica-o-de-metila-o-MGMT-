@@ -1,0 +1,22 @@
+8.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.6s 3 0.00s - to python to disable frozen modules.
+8.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.3s 7 0.00s - to python to disable frozen modules.
+9.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+355.4s 9 88 de 88 pacientes | 352 séries
+494.6s 10 AUC por semente: {'s42': np.float64(0.659), 's43': np.float64(0.659), 's44': np.float64(0.609)} | média: 0.642
+494.6s 11 AUC do ensemble (média das 3 sementes): 0.646 | esperado no nb 05 (geom_photo): 0,642 ± 0,029 por semente
+494.6s 12 semente 42: correlação com a predição salva = 1.0000 | dif. absoluta máxima = 0.0000
+494.6s 13 semente 43: correlação com a predição salva = 1.0000 | dif. absoluta máxima = 0.0000
+494.7s 14 semente 44: correlação com a predição salva = 1.0000 | dif. absoluta máxima = 0.0000
+500.0s 15 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+500.0s 16 cells[i][c] = re.sub('\\\\\|', '|', cell)
+500.2s 17 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+500.2s 18 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+501.1s 19 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+501.2s 20 [NbConvertApp] Writing 9753 bytes to __notebook__.ipynb
+503.9s 21 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+504.5s 22 [NbConvertApp] Writing 304036 bytes to __results__.html

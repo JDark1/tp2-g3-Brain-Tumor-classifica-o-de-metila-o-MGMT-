@@ -1,0 +1,12 @@
+{
+  "best_cnn": "resnet50",
+  "best_vit": "dinov2_small",
+  "best_overall": "resnet50",
+  "models": [
+    "resnet50",
+    "vit_small",
+    "dinov2_small",
+    "radimagenet_resnet50"
+  ],
+  "criterio": "maior AUC m\u00e9dio de valida\u00e7\u00e3o (fine-tuning cosseno+geom, 3 sementes)"
+}

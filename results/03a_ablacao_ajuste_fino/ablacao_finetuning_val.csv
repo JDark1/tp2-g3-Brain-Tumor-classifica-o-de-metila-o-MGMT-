@@ -1,0 +1,4 @@
+model,strategy,mean,std,count
+resnet50,const,0.669,0.027,3
+resnet50,cosine,0.66,0.012,3
+resnet50,llrd,0.655,0.006,3

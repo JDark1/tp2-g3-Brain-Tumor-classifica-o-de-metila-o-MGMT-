@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Dados do desafio e caches (grandes / sujeitos a termos da competição)
+*.dcm
+cache_*/
+*.npz
+*.npy
+rsna-miccai-brain-tumor-radiogenomic-classification/
+
+# Pesos treinados (publicados no Kaggle Dataset jppr12/tp2-g3-pesos)
+weights/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

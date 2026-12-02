@@ -1,0 +1,13 @@
+split,pacientes,imagens,sequencia
+test,88,18838,FLAIR
+train,409,85142,FLAIR
+val,88,17881,FLAIR
+test,88,15986,T1w
+train,409,74822,T1w
+val,88,15709,T1w
+test,88,17010,T1wCE
+train,409,79752,T1wCE
+val,88,16784,T1wCE
+test,88,18891,T2w
+train,409,86886,T2w
+val,88,18162,T2w

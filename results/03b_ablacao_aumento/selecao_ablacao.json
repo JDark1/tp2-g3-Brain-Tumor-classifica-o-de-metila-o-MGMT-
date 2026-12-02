@@ -1,0 +1,9 @@
+{
+  "best_strategy": {
+    "resnet50": "const"
+  },
+  "criterio": "AUC m\u00e9dio de valida\u00e7\u00e3o",
+  "best_aug": {
+    "resnet50": "geom_photo"
+  }
+}
