@@ -109,7 +109,7 @@ python tp2/tests/test_canonicalize_synthetic.py
 2. Tag timm `vit_small_patch14_dinov2.lvd142m` existe (confirmado em busca); `img_size=168` (ViT-S/16 também com 168; o corte final de 8 px no patch é suposição a validar no smoke test).
 
 ## Uso de IA generativa
-O assistente Claude (Anthropic) foi usado como apoio no rascunho e na depuração do código dos notebooks, na organização das análises estatísticas e no rascunho do artigo. Números, decisões metodológicas e referências foram revisados e validados pelo grupo.
+Os assistentes de IA Claude (Anthropic) e ChatGPT (OpenAI) foram usados como apoio. O Claude auxiliou no rascunho e na depuração do código dos notebooks e na organização das análises estatísticas. O ChatGPT auxiliou na redação do artigo e na conferência de resultados e referências. Todo o conteúdo técnico, as decisões metodológicas, os números e as referências foram revisados e validados pelos autores.
 
 ## Licença
 Código sob licença MIT (ver `LICENSE`, se incluído). Os dados do desafio pertencem aos organizadores da competição e não são redistribuídos.
